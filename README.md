@@ -1,5 +1,5 @@
 #My info
-my first Git Project
+my first Git Project developed
 
 I will add some 
 html
