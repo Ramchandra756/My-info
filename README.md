@@ -11,4 +11,4 @@ html
 css
 javascript
 
-## about this project
+## about this section
